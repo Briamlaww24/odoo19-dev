@@ -1,0 +1,17 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/odoo-19/.venv/bin/python",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/odoo-19",
+        "${workspaceFolder}/odoo-19/addons",
+        "${workspaceFolder}/odoo-curso/addons"
+    ],
+    "editor.rulers": [79, 119],
+    "files.associations": {
+        "*.xml": "xml",
+        "*.csv": "csv"
+    },
+    "[python]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    }
+}

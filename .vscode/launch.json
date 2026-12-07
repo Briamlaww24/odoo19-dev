@@ -1,0 +1,51 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Odoo 19: arrancar servidor",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/odoo-19/odoo-bin",
+            "args": ["-c", "${workspaceFolder}/odoo-curso/odoo.conf"],
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "Odoo 19: actualizar módulo",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/odoo-19/odoo-bin",
+            "args": [
+                "-c", "${workspaceFolder}/odoo-curso/odoo.conf",
+                "-d", "equipo_prestamos_dev",
+                "-u", "${input:moduleName}",
+                "--stop-after-init"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "Odoo 19: ejecutar tests",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/odoo-19/odoo-bin",
+            "args": [
+                "-c", "${workspaceFolder}/odoo-curso/odoo.conf",
+                "-d", "equipo_prestamos_dev",
+                "-u", "${input:moduleName}",
+                "--test-enable",
+                "--stop-after-init"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": false
+        }
+    ],
+    "inputs": [
+        {
+            "id": "moduleName",
+            "description": "Nombre del módulo",
+            "default": "equipo_prestamos",
+            "type": "promptString"
+        }
+    ]
+}
