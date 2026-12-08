@@ -31,6 +31,8 @@
     # always loaded
     'data': [
         # 'security/ir.model.access.csv',
+        'security/equipo_prestamos_groups.xml',
+        'security/ir.model.access.csv',
     ],
     'installable': True,
     'application': True,
