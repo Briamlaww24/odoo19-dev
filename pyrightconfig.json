@@ -1,0 +1,17 @@
+{
+    "venvPath": "./odoo-19",
+    "venv": ".venv",
+    "pythonVersion": "3.12",
+    "typeCheckingMode": "basic",
+    "extraPaths": [
+        "./odoo-19",
+        "./odoo-19/addons",
+        "./odoo-curso/addons"
+    ],
+    "include": [
+        "./odoo-curso/addons"
+    ],
+    "reportMissingImports": "error",
+    "reportUnannotatedClassAttribute": "none",
+    "reportPrivateImportUsage": "none"
+}

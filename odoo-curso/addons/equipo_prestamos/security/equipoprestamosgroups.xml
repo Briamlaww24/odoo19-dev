@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Categoría: agrupa nuestros grupos en la ficha del usuario -->
+    <record id="module_category_equipo_prestamos" model="ir.module.category">
+        <field name="name">Préstamos de Equipos</field>
+        <field name="description">Gestión del préstamo de equipos</field>
+        <field name="sequence">50</field>
+    </record>
+
+    <!-- Grupo 1: Usuario — registra préstamos y consulta equipos -->
+    <record id="group_equipo_prestamos_user" model="res.groups">
+        <field name="name">Usuario</field>
+        <field name="category_id" ref="module_category_equipo_prestamos"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <!-- Grupo 2: Responsable — además administra el catálogo -->
+    <record id="group_equipo_prestamos_manager" model="res.groups">
+        <field name="name">Responsable</field>
+        <field name="category_id" ref="module_category_equipo_prestamos"/>
+        <!-- Hereda todo lo del Usuario -->
+        <field name="implied_ids" eval="[(4, ref('group_equipo_prestamos_user'))]"/>
+        <!-- El administrador de la base es Responsable desde la instalación -->
+        <field name="users" eval="[(4, ref('base.user_admin'))]"/>
+    </record>
+
+</odoo>
