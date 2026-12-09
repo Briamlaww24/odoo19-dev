@@ -33,6 +33,7 @@
         # 'security/ir.model.access.csv',
         'security/equipo_prestamos_groups.xml',
         'security/ir.model.access.csv',
+        'views/equipo_views.xml',
     ],
     'installable': True,
     'application': True,

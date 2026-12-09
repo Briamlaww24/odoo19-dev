@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ① vista de lista      → aquí -->
+
+    <!-- ② vista de formulario → aquí -->
+
+    <!-- ③ acción de ventana   → aquí -->
+
+    <!-- ④ menús               → aquí -->
+
+</odoo>

@@ -1,0 +1,15 @@
+<!-- ❌ Odoo 16 y anteriores: ya NO funciona en Odoo 19 -->
+<field name="codigo"
+       attrs="{'invisible': [('estado', '=', 'mantenimiento')],
+               'required': [('estado', '=', 'disponible')]}"/>
+
+<!-- ✅ Odoo 19 -->
+<field name="codigo"
+       invisible="estado == 'mantenimiento'"
+       required="estado == 'disponible'"/>
+
+
+<field name="codigo"   invisible="estado != 'disponible' or categoria == 'otro'"/>
+<button name="action_x" invisible="estado not in ('disponible', 'prestado')"/>
+
+<field name="equipo_id" column_invisible="parent.estado == 'borrador'"/>

@@ -1,0 +1,9 @@
+<form>
+  ├── <header>             ← barra superior: botones de workflow y statusbar
+  └── <sheet>              ← el "papel" blanco con bordes, el contenedor visual
+        ├── <div class="oe_title">   ← el título grande del registro
+        ├── <div class="oe_button_box">  ← botones inteligentes (stat buttons)
+        ├── <group>        ← agrupa campos en columnas alineadas
+        │     └── <group>  ← un <group> anidado = una columna de campos
+        └── <notebook>     ← pestañas
+              └── <page>

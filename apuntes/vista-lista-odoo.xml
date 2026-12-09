@@ -1,0 +1,10 @@
+<list string="Equipos"
+      decoration-success="estado == 'disponible'"
+      decoration-warning="estado == 'mantenimiento'"
+      decoration-muted="estado == 'prestado'"
+      multi_edit="1">
+    <field name="codigo" optional="show"/>
+    <field name="name"/>
+    <field name="categoria" optional="hide"/>
+    <field name="estado" widget="badge"/>
+</list>

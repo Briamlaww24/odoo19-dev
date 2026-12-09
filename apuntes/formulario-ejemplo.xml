@@ -1,0 +1,14 @@
+<form string="Equipo">
+    <sheet>
+        <group>
+            <group>
+                <field name="name"/>
+                <field name="codigo"/>
+            </group>
+            <group>
+                <field name="categoria"/>
+                <field name="estado"/>
+            </group>
+        </group>
+    </sheet>
+</form>
